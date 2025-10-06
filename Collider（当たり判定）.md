@@ -1,4 +1,4 @@
-# 🎮 BaseSystem「Colliderの使い方」まとめ（授業用）
+# 🎮 BaseSystem「Colliderの使い方」まとめ
 
 このページでは、BaseSystem内で使用している **当たり判定（Collider）システム** の使い方を、    
 分かりやすいように図解とコード例を交えて解説します。
